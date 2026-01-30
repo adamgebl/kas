@@ -1,0 +1,2 @@
+# kas
+untuk menyimpan kas
